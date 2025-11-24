@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Admin",
+        "email": "admin@monlau.com",
+        "password": "$2y$12$HGrN1aVF2Bz7oHDSzkxlg.9Hy0PWGbgO0xlcfsWIMjohWL98MJwjK",
+        "rol": "admin"
+    },
+    {
+        "id": 2,
+        "nombre": "Alizon",
+        "email": "alizon@monlau.com",
+        "password": "$2y$12$PnWBuKVjYBGeGUTZMtYJU.6jmrO0nBfB0ZI8SDk1PDhzYN0acjw1i",
+        "rol": "user"
+    },
+    {
+        "id": 3,
+        "nombre": "Alex",
+        "email": "alex@monlau.com",
+        "password": "$2y$12$6Rp7zW8e5CSm4GFGp3HEYOfQT9qID8XlUalZ2Y48WEqQqHlBHVXKy",
+        "rol": "admin"
+    }
+]
